@@ -7,3 +7,5 @@ http://www.davespace.co.uk/arm/introduction-to-arm/arithmetic.html
 https://gef.readthedocs.io/en/master/
 
 https://azeria-labs.com/arm-data-types-and-registers-part-2/
+
+http://site.iugaza.edu.ps/ehabib/files/Assembly-chapter4.pdf
